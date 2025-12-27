@@ -1,0 +1,9 @@
+torch
+transformers
+accelerate
+modelscope
+streamlit
+neo4j
+pandas
+datasets
+sentence-transformers
